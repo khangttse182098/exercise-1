@@ -1,0 +1,18 @@
+.container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title {
+  margin: 8% 0px;
+}
+
+.input {
+  display: block;
+}
+
+.label {
+  font-weight: 600;
+}

@@ -1,0 +1,13 @@
+Bài tập: tính mortgage (khoản vay mua nhà),
+=========
+Ví dụ:
+Vay: P = 1,000,000
+Thời gian: 20 năm → n = 240 tháng
+Lãi suất năm: 7% → r = 0.07 / 12 ≈ 0.005833
+=> tính M = P [ r(1+r)^n ] / [ (1+r)^n – 1]
+=========
+Note:
+M	Số tiền trả hàng tháng (Monthly Payment)
+P	Số tiền vay ban đầu (Loan principal)
+r	Lãi suất hàng tháng (Monthly interest rate) = annualRate / 12 / 100
+n	Tổng số tháng vay = years × 12
